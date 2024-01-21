@@ -1,6 +1,7 @@
 ## Tips
 ### sqlxでバルクインサート
 [QueryBuilder](https://docs.rs/sqlx-core/latest/sqlx_core/query_builder/struct.QueryBuilder.html#example-mysql) を使う
+
 https://github.com/launchbadge/sqlx/issues/294#issuecomment-1678016821
 
 ### `Some` なら更新する、 `None` ならしない
@@ -12,3 +13,5 @@ https://github.com/launchbadge/sqlx/issues/294#issuecomment-1678016821
 `IFNULL` を使う。`COALESCE` でも可。
 
 `SELECT items WHERE id = IFNULL(?, id);`
+
+ただし、インデックスが効かないっぽい。
